@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jan Karl Pague | Portfolio</title>
+  <style>
+    /* ====== GENERAL STYLES ====== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background-color: #0a1436; /* dark royal blue */
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    a {
+      color: #ffd700; /* golden accent */
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    a:hover {
+      color: #00d4ff; /* cyan hover */
+    }
+
+    section {
+      padding: 80px 10%;
+      min-height: 100vh;
+    }
+
+    h1, h2, h3 {
+      margin-bottom: 20px;
+      letter-spacing: 1px;
+    }
+
+    /* ====== NAVBAR ====== */
+    nav {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      left: 0;
+      background: rgba(10, 20, 54, 0.9);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 10%;
+      z-index: 1000;
+      backdrop-filter: blur(10px);
+    }
+
+    nav a {
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      border-bottom: 2px solid #ffd700;
+    }
+
+    /* ====== HERO ====== */
+    #hero {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    #hero h1 {
+      font-size: 3rem;
+      color: #ffd700;
+      animation: fadeIn 2s ease-in;
+    }
+
+    #hero p {
+      max-width: 600px;
+      margin: 20px 0;
+      font-size: 1.2rem;
+    }
+
+    .btn {
+      padding: 12px 25px;
+      background: #ffd700;
+      color: #0a1436;
+      font-weight: bold;
+      border-radius: 30px;
+      transition: 0.3s;
+      display: inline-block;
+    }
+
+    .btn:hover {
+      background: #00d4ff;
+      color: #fff;
+      transform: scale(1.05);
+    }
+
+    /* ====== ABOUT ====== */
+    #about {
+      background: #101c4a;
+      border-radius: 20px;
+    }
+
+    /* ====== SKILLS ====== */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .skill-card {
+      background: #14255c;
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-10px);
+    }
+
+    /* ====== EXPERIENCE ====== */
+    .exp-card {
+      background: #14255c;
+      padding: 20px;
+      border-radius: 15px;
+      margin-bottom: 20px;
+      transition: 0.3s;
+    }
+
+    .exp-card:hover {
+      transform: scale(1.02);
+    }
+
+    /* ====== FOOTER ====== */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0a1436;
+      border-top: 1px solid #fff2;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo"><a href="#hero">J. Pague</a></div>
+    <div>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="hero">
+    <h1>Hi, I'm Jan Karl Malone Celmar Pague</h1>
+    <p>A resourceful and detail-oriented professional with experience in administrative support, client communication, project coordination, and digital marketing.</p>
+    <a href="#contact" class="btn">Let’s Connect</a>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am passionate about creating strategies that engage audiences, strengthen customer loyalty, and deliver impactful results. With a background in Environmental Science and professional experience in customer service, social media, and email marketing, I combine analytical skills with creativity to solve problems effectively.
+    </p>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card">Social Media Management</div>
+      <div class="skill-card">Copywriting & Headline Writing</div>
+      <div class="skill-card">Content Creation & Scheduling</div>
+      <div class="skill-card">Photojournalism & Event Coverage</div>
+      <div class="skill-card">Graphic Design</div>
+      <div class="skill-card">Audience Engagement</div>
+      <div class="skill-card">Email Marketing Campaigns</div>
+      <div class="skill-card">Data Entry & Analytics</div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE SECTION -->
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="exp-card">
+      <h3>Email Marketing Specialist | Klikbase (Mar 2025 - Sep 2025)</h3>
+      <p>Created and managed campaigns to boost engagement and conversions, while analyzing performance to optimize results.</p>
+    </div>
+    <div class="exp-card">
+      <h3>Customer Service Adviser | Concentrix (Aug 2023 - Nov 2024)</h3>
+      <p>Assisted customers with inquiries and concerns, exceeding targets and ensuring satisfaction and loyalty.</p>
+    </div>
+    <div class="exp-card">
+      <h3>Social Media Manager | The Trailblazer (Feb 2022 - 2023)</h3>
+      <p>Managed and scheduled posts, created campaigns, and improved community engagement with creative content.</p>
+    </div>
+    <div class="exp-card">
+      <h3>Photojournalist | The Trailblazer (Aug 2020 - Jan 2023)</h3>
+      <p>Covered events and captured stories through impactful visual content and reporting.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:paguej2@gmail.com">paguej2@gmail.com</a></p>
+    <p>Phone: <a href="tel:+639979284101">+63 997 928 4101</a></p>
+    <p>Location: Cagayan de Oro City, Philippines</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Jan Karl Malone Celmar Pague. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
